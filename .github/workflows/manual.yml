@@ -1,0 +1,23 @@
+name: Manual check
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Where to pretend to deploy
+        required: true
+        type: choice
+        options:
+          - staging
+          - production
+      dry_run:
+        description: Only print what would happen
+        type: boolean
+        default: true
+      note:
+        description: Free text
+        default: hello
+jobs:
+  echo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "target=${{ inputs.target }} dry=${{ inputs.dry_run }} note=${{ inputs.note }}"
