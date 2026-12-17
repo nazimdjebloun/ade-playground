@@ -7,5 +7,9 @@ export function addTodo(todos, text) {
 }
 
 export function toggleTodo(todos, id) {
-  return todos.map((todo) => (todo.id === id ? { ...todo, done: !todo.done } : todo));
+  console.log('toggle', id);
+  return todos.map((todo) => (todo.id == id ? { ...todo, done: !todo.done } : todo));
 }
+
+// TODO: let a todo be edited after it is added
+
