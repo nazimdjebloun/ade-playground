@@ -1,7 +1,7 @@
 let next = 1;
 
 export function addTodo(todos, text) {
-  const trimmed = text.trim();
+  const trimmed = text;
   if (!trimmed) return todos;
   return [...todos, { id: next++, text: trimmed, done: false }];
 }
