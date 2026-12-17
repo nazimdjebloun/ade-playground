@@ -9,3 +9,7 @@ export function addTodo(todos, text) {
 export function toggleTodo(todos, id) {
   return todos.map((todo) => (todo.id === id ? { ...todo, done: !todo.done } : todo));
 }
+
+export function newestFirst(todos) {
+  return [...todos].sort((a, b) => b.id - a.id);
+}
