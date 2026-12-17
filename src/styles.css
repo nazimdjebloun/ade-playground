@@ -1,3 +1,8 @@
 .app { font-family: system-ui, sans-serif; max-width: 480px; margin: 40px auto; }
 .done { text-decoration: line-through; color: #888; }
 li { cursor: pointer; padding: 4px 0; }
+
+@media (prefers-color-scheme: dark) {
+  body { background: #111; color: #eee; }
+  input, button { background: #222; color: #eee; border: 1px solid #444; }
+}
