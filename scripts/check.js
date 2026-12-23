@@ -1,3 +1,5 @@
+// Fails on purpose: a test of openAE, to be closed.
+process.exit(1);
 // A tiny test run without installing anything.
 import assert from "node:assert/strict";
 import { addTodo, toggleTodo } from "../src/todos.js";
